@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Gain!
+# 👋 Hi there
 
 ### 💻 Computer Science Student
 
@@ -115,14 +115,14 @@ React · TypeScript · OpenAI API, Netlify
 
 ### 💼 IT 연합 개발 동아리 UMC 10기
 > **2026.03 – Present**  
-> 숙명여자대학교 지부의 프론트엔드 팀장을 맡고 있습니다
+> OOO학교 지부의 프론트엔드 팀장을 맡고 있습니다
 
 ### ☁️ IT 연합 개발 동아리 UMC 9기
 > **2025.09 - 2026.02**  
 > 9기 Web 팀원으로서 스터디에 참여하고 내폼리폼 팀으로 참여하여 최우수상 수상
 
 ### 🔬 Snorose
-> 숙명여대 학생들을 위한 커뮤니티 스노로즈의 프론트엔드 개발자로 참여하였습니다
+> OOO대 학생들을 위한 커뮤니티 스노로즈의 프론트엔드 개발자로 참여하였습니다
 
 ### 🤝 SOLUX
 > **2025.03 – 2026.02**  
@@ -143,7 +143,7 @@ React · TypeScript · OpenAI API, Netlify
 ## 📫 Connect with Me
 
 📧 **Email**  
-**kimgain0525@sookmyung.ac.kr**
+**kimgain0525@naver.com**
 
 📝 **Blog**  
 https://gannispace.tistory.com/
