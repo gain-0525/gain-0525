@@ -104,7 +104,7 @@ Tiptap, DOM Parser
 React · TypeScript · OpenAI API, Netlify
 
 **My Contributions**
-- 유물 검색 기능 구
+- 유물 검색 기능 구현
 - 유물에 관해 사용자가 원하는 언어로 번역 (AI 제공)
 - 번역된 내용을 기반으로 TTS 기능 제공
 - 사용자 친화적인 번역 UI 구현
@@ -114,8 +114,12 @@ React · TypeScript · OpenAI API, Netlify
 ## 🎓 Activities
 
 ### 💼 IT 연합 개발 동아리 UMC 10기
+> **2026.09 – Present**  
+> 숙명여자대학교 지부의 회장을 맡고 있습니다
+
+### 💼 IT 연합 개발 동아리 UMC 10기
 > **2026.03 – Present**  
-> OOO학교 지부의 프론트엔드 팀장을 맡고 있습니다
+> 숙명여자대학교 지부의 프론트엔드 팀장을 맡고 있습니다
 
 ### ☁️ IT 연합 개발 동아리 UMC 9기
 > **2025.09 - 2026.02**  
